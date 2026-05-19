@@ -1,0 +1,11 @@
+{
+  "living_room": {
+    "light": "Smart Bulb",
+    "temperature_sensor": "Xiaomi Sensor",
+    "motion_sensor": "Philips Hue"
+  },
+  "bedroom": {
+    "smart_plug": "TP-Link Kasa",
+    "fan": "Hunter Fan"
+  }
+}
